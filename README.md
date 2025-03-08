@@ -1,10 +1,10 @@
-# babel-plugin-dot-dot-slash 
+# @afzalimdad9/babel-plugin-dot-dot-slash 
 
 > Babel plugin to solve the `../../../` problem.
 
-[![travis build](https://img.shields.io/travis/schiehll/babel-plugin-dot-dot-slash.svg?style=flat-square)](https://travis-ci.org/schiehll/babel-plugin-dot-dot-slash)
-[![version](https://img.shields.io/npm/v/babel-plugin-dot-dot-slash.svg?style=flat-square)](http://npm.im/babel-plugin-dot-dot-slash)
-[![MIT License](https://img.shields.io/npm/l/babel-plugin-dot-dot-slash.svg?style=flat-square)](http://opensource.org/licenses/MIT)
+[![travis build](https://img.shields.io/travis/afzalimdad9/babel-plugin-dot-dot-slash.svg?style=flat-square)](https://travis-ci.org/afzalimdad9/babel-plugin-dot-dot-slash)
+[![version](https://img.shields.io/npm/v/@afzalimdad9/babel-plugin-dot-dot-slash.svg?style=flat-square)](http://npm.im/@afzalimdad9/babel-plugin-dot-dot-slash)
+[![MIT License](https://img.shields.io/npm/l/@afzalimdad9/babel-plugin-dot-dot-slash.svg?style=flat-square)](http://opensource.org/licenses/MIT)
 
 ## Example
 ```js
@@ -17,7 +17,7 @@ import Module from '+/path/to/module.js'
 
 ## Install
 ```
-npm install --save-dev babel-plugin-dot-dot-slash
+npm install --save-dev @afzalimdad9/babel-plugin-dot-dot-slash
 ```
 
 Then you only need to specify it as a Babel plugin, which you would typically do in your `.babelrc` file:
